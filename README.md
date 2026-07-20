@@ -1,4 +1,5 @@
 # StudyRun 🎓
+https://bravowhiskybravo.github.io/Study_Run/
 
 A Mario-style platformer where the ? blocks are flashcards, the enemies give you lives, and every coin you collect buys hints on hard questions. One HTML file. No login. No tracking. Works offline.
 
